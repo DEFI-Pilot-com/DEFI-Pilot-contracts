@@ -1,0 +1,20 @@
+# Foundry build output
+cache/
+out/
+
+/lib/*/*
+
+# Coverage
+coverage/
+lcov.info
+
+# Environment
+.env
+
+# Node dependencies
+node_modules/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
